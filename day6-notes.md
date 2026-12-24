@@ -151,7 +151,7 @@
 
 ## Resources Active (End of Day 6)
 - EC2: fazil-practice-ec2-1 — **STOPPED**
-- S3: fazil-practice-1127, fazil-logs-bucket, config-bucket-898565151730
+- S3: fazil-practice-1127, fazil-logs-bucket, config-bucket-<account-id>
 - Lambda: fazil-s3-logger (working with Parameter Store integration)
 - SNS: fazil-CPU-alert (confirmed working)
 - EventBridge: fazil-iam-user-alerr (confirmed working with CloudTrail)
