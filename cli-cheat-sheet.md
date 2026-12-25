@@ -52,3 +52,24 @@ Pattern: aws + service + action + --options
 - --output table or text : change how it looks
 - --region : which region
 - help : aws iam help shows all commands
+
+## Added on Day 10
+
+### Users and groups
+- aws iam create-user --user-name USER
+- aws iam get-user --user-name USER --query User.Arn --output text : his ARN
+- aws iam add-user-to-group --user-name USER --group-name GROUP
+- aws iam list-attached-group-policies --group-name GROUP : what the group gives
+- aws iam delete-user --user-name USER : only works when nothing is attached any more
+
+### Finding ARNs
+- aws iam list-users --query "Users[*].[UserName,Arn]" --output table
+- aws iam list-policies --scope Local --query "Policies[*].[PolicyName,Arn]" --output table
+
+### Simulator, full command
+- aws iam simulate-principal-policy --policy-source-arn USER-ARN --action-names s3:GetObject s3:PutObject --resource-arns arn:aws:s3:::BUCKET/test.txt --query "EvaluationResults[*].[EvalActionName,EvalDecision]" --output table
+
+### Logs and alerts
+- aws logs tail /aws/lambda/FUNCTION --since 20m --region us-east-1 : newest log lines
+- aws sns list-subscriptions --region us-east-1 : who gets the alerts
+- aws ssm get-parameter --name NAME --region us-east-1 --query Parameter.Value --output text : read a value
