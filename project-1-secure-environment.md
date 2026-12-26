@@ -47,7 +47,7 @@ The email shows the bucket, file name, size, time and the IP address of the uplo
 
 If the Lambda crashes, no alert is sent and everything looks fine. So I added a CloudWatch alarm on Lambda errors. It sends me an email after a single error.
 
-I tested it by sending the Lambda an event it cannot read. The test found a real problem: **the function timed out after 3 seconds.** That is the default limit, and after a longer break the Lambda needs almost that long just to start. A real alert could have been lost. I raised the timeout to 15 seconds and tested both cases again.
+I tested it by sending the Lambda an event it cannot read. The test found a real problem: **the function timed out after 3 seconds.** That is the default limit, and after a longer break the Lambda needs almost that long just to start. A real alert could have been lost. I raised the timeout to 20 seconds and tested both cases again.
 
 ## What I would do better
 
