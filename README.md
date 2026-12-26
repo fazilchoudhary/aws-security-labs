@@ -11,6 +11,7 @@ I am Fazil, a BCA graduate from Bangalore, and I am learning cloud security by b
 - **My CLI was running with the root key.** I created an admin user with MFA, moved the CLI to it, tested everything and deleted the root key
 - **A forgotten access key** on a test user, more than 100 days old. Deleted
 - **Old open ports.** My practice server still had port 22 open for an old IP address and port 80 open for everyone, left over from earlier labs. Closed both
+- **An alert that could fail silently.** My upload alert was close to the 3 second Lambda timeout. I found it while testing a new alarm for Lambda errors, and fixed it
 - **Hidden access through a group.** A user had no S3 policy, but could still read S3. The policy simulator showed me why
 - **Policies that did nothing.** Two of my first policies were accepted by AWS, but did not work. Now I always test one action that should work and one that should fail
 

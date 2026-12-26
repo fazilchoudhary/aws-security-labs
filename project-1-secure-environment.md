@@ -43,10 +43,15 @@ The email shows the bucket, file name, size, time and the IP address of the uplo
 - Uploaded a normal .txt file: no email, only a log entry
 - Once an email seemed to be missing. I checked S3, the Lambda log, the code, the SNS topic and the subscription one by one. All were fine, my mail app was just not loading new mails
 
+## Update: an alarm for the alarm
+
+If the Lambda crashes, no alert is sent and everything looks fine. So I added a CloudWatch alarm on Lambda errors. It sends me an email after a single error.
+
+I tested it by sending the Lambda an event it cannot read. The test found a real problem: **the function timed out after 3 seconds.** That is the default limit, and after a longer break the Lambda needs almost that long just to start. A real alert could have been lost. I raised the timeout to 15 seconds and tested both cases again.
+
 ## What I would do better
 
 - Move the server to the private subnet and use a NAT gateway or VPC endpoints
-- Add a CloudWatch alarm on Lambda errors. If the Lambda crashes, no alert is sent and everything looks fine
 - Scan the content of the file. My Lambda only checks the name, so a renamed file would get through
 - Build it with Terraform instead of clicking it together
 
