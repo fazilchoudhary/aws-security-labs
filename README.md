@@ -5,6 +5,7 @@ I am Fazil, a BCA graduate from Bangalore, and I am learning cloud security by b
 ## Projects
 
 - [Project 1 - Secure AWS environment with upload alerts](project-1-secure-environment.md): VPC, EC2 without SSH, private S3 bucket and an email alert for suspicious files
+- [Project 2 - Secure VPC](project-2-secure-vpc.md): public and private subnets, NACLs, security groups and what I found in the flow logs
 
 ## Things I found and fixed in my own account
 
@@ -31,6 +32,5 @@ I am Fazil, a BCA graduate from Bangalore, and I am learning cloud security by b
 
 ## Next
 
-- Project 2: README is coming
 - Project 3: alerts for root login, IAM changes and public buckets
 - Docker and Terraform
