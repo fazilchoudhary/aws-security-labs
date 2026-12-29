@@ -28,6 +28,7 @@ I am Fazil, a BCA graduate from Bangalore, and I am learning cloud security by b
 - [Day 8](day8-notes.md): root key fix, policy evaluation, first Python
 - [Day 9](day9-notes.md): testing policies, Python loops, trust policies
 - [Day 10](day10-notes.md): troubleshooting, permission boundaries
+- [Day 12](day12-notes.md): CloudTrail, alarms for root login, permission changes and public buckets
 - [My AWS CLI cheat sheet](cli-cheat-sheet.md)
 
 ## Next
