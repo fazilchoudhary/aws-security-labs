@@ -29,6 +29,7 @@ I am Fazil, a BCA graduate from Bangalore, and I am learning cloud security by b
 - [Day 9](day9-notes.md): testing policies, Python loops, trust policies
 - [Day 10](day10-notes.md): troubleshooting, permission boundaries
 - [Day 12](day12-notes.md): CloudTrail, alarms for root login, permission changes and public buckets
+- [Day 13](day13-notes.md): EventBridge patterns, a better bucket alarm, deleting a KMS key safely
 - [My AWS CLI cheat sheet](cli-cheat-sheet.md)
 
 ## Next
